@@ -1,0 +1,162 @@
+{
+    "variable": {
+        "gaming": {
+            "title": "Player Score",
+            "example": "let score = 0;",
+            "context": "tracking points in a game",
+            "visual": "🎮"
+        },
+        "music": {
+            "title": "Beat Tempo",
+            "example": "let bpm = 120;",
+            "context": "setting the speed of music",
+            "visual": "🎵"
+        },
+        "drawing": {
+            "title": "Brush Size",
+            "example": "let brushSize = 5;",
+            "context": "controlling drawing tool width",
+            "visual": "🎨"
+        },
+        "acting": {
+            "title": "Scene Number",
+            "example": "let sceneNumber = 1;",
+            "context": "tracking which scene you're in",
+            "visual": "🎭"
+        },
+        "sports": {
+            "title": "Team Score",
+            "example": "let teamScore = 0;",
+            "context": "tracking points in a match",
+            "visual": "⚽"
+        }
+    },
+    "loop": {
+        "gaming": {
+            "title": "Enemy Waves",
+            "example": "for (let wave = 1; wave <= 5; wave++)",
+            "context": "spawning enemies multiple times",
+            "visual": "👾"
+        },
+        "music": {
+            "title": "Chorus Repeat",
+            "example": "for (let repeat = 1; repeat <= 3; repeat++)",
+            "context": "playing the chorus 3 times",
+            "visual": "🔁"
+        },
+        "drawing": {
+            "title": "Pattern Draw",
+            "example": "for (let i = 0; i < 10; i++)",
+            "context": "drawing repeated shapes",
+            "visual": "🖌️"
+        },
+        "acting": {
+            "title": "Rehearsal Runs",
+            "example": "for (let take = 1; take <= 5; take++)",
+            "context": "practicing a scene multiple times",
+            "visual": "🎬"
+        },
+        "sports": {
+            "title": "Training Laps",
+            "example": "for (let lap = 1; lap <= 10; lap++)",
+            "context": "running laps around the field",
+            "visual": "🏃"
+        }
+    },
+    "condition": {
+        "gaming": {
+            "title": "Power-Up Logic",
+            "example": "if (hasPowerUp) { speed *= 2; }",
+            "context": "making decisions based on game state",
+            "visual": "⚡"
+        },
+        "music": {
+            "title": "Beat Drop",
+            "example": "if (currentTime === dropTime) { playBass(); }",
+            "context": "triggering sounds at specific moments",
+            "visual": "🔊"
+        },
+        "drawing": {
+            "title": "Color Choice",
+            "example": "if (isPrimary) { color = 'red'; } else { color = 'purple'; }",
+            "context": "choosing colors based on conditions",
+            "visual": "🌈"
+        },
+        "acting": {
+            "title": "Character Emotion",
+            "example": "if (isHappy) { smile(); } else { frown(); }",
+            "context": "changing expression based on mood",
+            "visual": "😊"
+        },
+        "sports": {
+            "title": "Strategy Decision",
+            "example": "if (score < opponentScore) { attackMode = true; }",
+            "context": "changing tactics based on game situation",
+            "visual": "🎯"
+        }
+    },
+    "function": {
+        "gaming": {
+            "title": "Attack Enemy",
+            "example": "function attackEnemy(damage) { enemyHealth -= damage; }",
+            "context": "reusable actions in the game",
+            "visual": "⚔️"
+        },
+        "music": {
+            "title": "Play Note",
+            "example": "function playNote(frequency, duration) { ... }",
+            "context": "organizing sound generation",
+            "visual": "🎹"
+        },
+        "drawing": {
+            "title": "Draw Circle",
+            "example": "function drawCircle(x, y, radius) { ... }",
+            "context": "reusable drawing operations",
+            "visual": "⭕"
+        },
+        "acting": {
+            "title": "Perform Action",
+            "example": "function performAction(actionType) { ... }",
+            "context": "organizing different actions",
+            "visual": "🎪"
+        },
+        "sports": {
+            "title": "Calculate Stats",
+            "example": "function calculateAverage(scores) { ... }",
+            "context": "computing performance metrics",
+            "visual": "📊"
+        }
+    },
+    "array": {
+        "gaming": {
+            "title": "Inventory Items",
+            "example": "let inventory = ['sword', 'shield', 'potion'];",
+            "context": "storing multiple items",
+            "visual": "🎒"
+        },
+        "music": {
+            "title": "Playlist",
+            "example": "let playlist = ['song1.mp3', 'song2.mp3'];",
+            "context": "organizing multiple tracks",
+            "visual": "📀"
+        },
+        "drawing": {
+            "title": "Color Palette",
+            "example": "let colors = ['red', 'blue', 'green'];",
+            "context": "storing color options",
+            "visual": "🎨"
+        },
+        "acting": {
+            "title": "Cast Members",
+            "example": "let cast = ['Alice', 'Bob', 'Charlie'];",
+            "context": "listing all actors",
+            "visual": "👥"
+        },
+        "sports": {
+            "title": "Team Roster",
+            "example": "let players = ['Player1', 'Player2'];",
+            "context": "tracking team members",
+            "visual": "📋"
+        }
+    }
+}
